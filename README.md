@@ -1,4 +1,4 @@
-# ✈️ Concierge — AI Trip Planner
+# ✈️ EMO — AI Trip Planner
 
 > A multi-agent AI system that plans real, personalized trips using live data — built with OpenAI Agents SDK, OpenTripMap, Tavily, and Gradio.
 
